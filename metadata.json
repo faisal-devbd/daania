@@ -1,0 +1,6 @@
+{
+  "name": "Creative Scroll Journey",
+  "description": "An interactive, scroll-driven visual journey through creative elements and meditative states, featuring parallax image reveals and split-text animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
